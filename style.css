@@ -1,0 +1,89 @@
+.p {
+    display: flex;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    justify-content: baseline;
+    align-items: baseline;
+}
+
+a {
+    text-decoration: none;
+    margin-left: 10px;
+    color: white;
+}
+
+body {
+    background-color: rgb(83, 12, 12);
+}
+
+.p h4 {
+    margin-left: 9px;
+    color: white;
+}
+
+#s {
+    background-color: orange;
+    border-radius: 10px;
+    padding: 8px 25px;
+    border: 0px solid black;
+}
+
+#ss {
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 8px 25px;
+    border: 1px solid white;
+    color: white;
+    margin-left: 15px;
+    transition: 1s;
+}
+
+#ss:hover {
+    transform: scale(1.3);
+    background-color: darkblue;
+}
+
+main {
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.seif {
+    margin-left: 50px;
+    animation: sefo 2s;
+}
+
+.zezo {
+    margin-left: 150px;
+    animation: seif 2s;
+}
+
+@keyframes seif {
+    from {
+        transform: translateY(500px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes sefo {
+    from {
+        transform: translateX(500px);
+    }
+
+    to {
+        transform: translateX(0px);
+    }
+}
+
+a:hover {
+    border-bottom: 2px orange solid;
+}
